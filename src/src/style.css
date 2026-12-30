@@ -1,0 +1,17 @@
+
+*{box-sizing:border-box}body{margin:0;background:#1d1650;color:#fff8e8;font:17px system-ui,sans-serif}
+main{max-width:520px;margin:auto;padding:16px 16px 100px;display:flex;flex-direction:column;gap:12px;animation:in .3s}
+.logo{display:flex;justify-content:center;gap:3px;margin:28px 0}.logo i{font:900 26px/40px system-ui;width:36px;text-align:center;background:#fff8e8;color:#1d1650;border-radius:6px;box-shadow:0 4px #ff4d6d;transform:rotate(-4deg)}.logo i:nth-child(even){transform:rotate(4deg);box-shadow:0 4px #ffc53d}
+button,input,select{font:inherit;border-radius:12px;border:2px solid transparent;padding:14px}
+button{background:#ffc53d;color:#1d1650;font-weight:800;cursor:pointer}button:active{transform:scale(.97)}button:disabled{opacity:.6}
+.alt{background:none;border-color:#ffc53d;color:#ffc53d}.link{background:none;color:#ffc53d;padding:6px}
+input,select{background:#fff8e8;color:#1d1650}input[type=checkbox]{width:24px;height:24px}
+header,.row,label,li,.ans{display:flex;justify-content:space-between;align-items:center;gap:8px}.row span{flex:1}
+.field{flex-direction:column;align-items:stretch}
+.letter{align-self:center;width:130px;height:130px;font:900 86px/130px system-ui;text-align:center;background:#fff8e8;color:#1d1650;border-radius:22px;box-shadow:0 8px #ff4d6d;animation:roll .8s}
+.clock{text-align:center;font-size:32px;margin:4px}
+.stop{position:sticky;bottom:12px;background:#ff4d6d;color:#fff;font-size:28px}
+.board{padding-left:24px}.board li{display:list-item;padding:6px 0}.board b{float:right}.board li:first-child{color:#ffc53d;font-size:1.2em}
+.ans{width:100%;margin-bottom:6px;background:#32287a;color:#fff8e8;text-align:left}.ans:disabled{opacity:1}.ans small{display:block;opacity:.7}.voted{border-color:#ff4d6d}.void span{text-decoration:line-through;color:#ff8fa3}
+.win{text-align:center;font-size:64px;animation:roll 1s}.err{background:#ff4d6d;padding:10px;border-radius:8px}
+@keyframes in{from{opacity:0}}@keyframes roll{from{transform:rotate(-360deg) scale(.2)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
